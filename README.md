@@ -124,16 +124,13 @@ I'm **Abhisek**, a B.Tech IT graduate from GGSIPU (USICT) who likes turning mess
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ABHISEK45&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHISEK45&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHISEK45&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=jupyter%20notebook,html,css" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ABHISEK45&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHISEK45&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
 
 ---
 
