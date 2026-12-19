@@ -11,8 +11,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ABHISEK45&label=Profile%20views&color=36BCF7&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/ABHISEK45?label=Followers&style=flat&color=36BCF7" alt="Followers" />
   <img src="https://img.shields.io/badge/Based%20in-India-36BCF7?style=flat" alt="Based in India" />
 </p>
 
