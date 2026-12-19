@@ -61,30 +61,29 @@ I'm **Abhisek**, a B.Tech IT graduate from GGSIPU (USICT) who likes turning mess
       <img src="https://img.shields.io/badge/-Apify-97D700?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ABHISEK45/Comment-Insights-AI">💬 Comment Insights AI</a></h4>
-      Paste an Instagram, YouTube, Facebook or TikTok link and get a report from its comments: what people ask, what they want to buy, sentiment, spam share and reply drafts.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/-LLM-black?style=flat-square" />
-      <img src="https://img.shields.io/badge/-Apify-97D700?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ABHISEK45/RowGuard">🛡️ RowGuard</a></h4>
-      Data-quality tests for table data. Write rules in YAML; each becomes one SQL query that returns the rows breaking it. Runs as a CLI and as a GitHub Action.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square" />
-      <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/ABHISEK45/fact-check-agent">🔎 Fact Check Agent</a></h4>
       Pulls factual claims out of a PDF, searches the live web for evidence and labels each claim as verified, false, inaccurate or unproven, with sources. Reports saved in PostgreSQL.
       <br/><br/>
       <img src="https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square" />
       <img src="https://img.shields.io/badge/-Tavily-111?style=flat-square" />
       <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ABHISEK45/multimodal-rag-agent">📚 Enterprise AI Copilot</a></h4>
+      Chat with your PDFs, text files and CSVs. RAG with FAISS vector search and a choice of Gemini, Claude, OpenAI or local Ollama models.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/-FAISS-0467DF?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ABHISEK45/Comment-Insights-AI">💬 Comment Insights AI</a></h4>
+      Paste an Instagram, YouTube, Facebook or TikTok link and get a report from its comments: what people ask, what they want to buy, sentiment, spam share and reply drafts.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/-LLM-black?style=flat-square" />
+      <img src="https://img.shields.io/badge/-Apify-97D700?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -96,11 +95,12 @@ I'm **Abhisek**, a B.Tech IT graduate from GGSIPU (USICT) who likes turning mess
       <img src="https://img.shields.io/badge/-LLM%20Agent-black?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ABHISEK45/multimodal-rag-agent">📚 Enterprise AI Copilot</a></h4>
-      Chat with your PDFs, text files and CSVs. RAG with FAISS vector search and a choice of Gemini, Claude, OpenAI or local Ollama models.
+      <h4><a href="https://github.com/ABHISEK45/RowGuard">🛡️ RowGuard</a></h4>
+      Data-quality tests for table data. Write rules in YAML; each becomes one SQL query that returns the rows breaking it. Runs as a CLI and as a GitHub Action.
       <br/><br/>
-      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/-FAISS-0467DF?style=flat-square" />
+      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square" />
+      <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
     </td>
   </tr>
 </table>
@@ -117,20 +117,6 @@ I'm **Abhisek**, a B.Tech IT graduate from GGSIPU (USICT) who likes turning mess
 | [Django Auth API](https://github.com/ABHISEK45/django-auth-api) | DRF auth with email OTP sign-up, HttpOnly cookie login and Swagger docs |
 
 </details>
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ABHISEK45&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHISEK45&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=jupyter%20notebook,html,css" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ABHISEK45&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
 
 ---
 
